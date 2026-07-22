@@ -1,0 +1,10 @@
+{
+  "name": "ZanzaRadar Studio",
+  "description": "App di rilevamento acustico zanzare in tempo reale per Mac con M-Audio 192 e AKG P120. Spettrogramma waterfall, radar direzionale 360°, allarmi acustici, notifiche push e registro rilevamenti.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
